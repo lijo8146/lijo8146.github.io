@@ -1,37 +1,17 @@
-title: "Lilly Jones, PhD | Earth and ESIIL Labs"
-description: "Research, Projects, and Teaching at CU Boulder"
+title: "Lilly Jones, PhD"
+description: "Environmental research and Earth data science teaching at CU Boulder."
 url: "https://lijo8146.github.io"
-baseurl: "" 
+baseurl: ""
 lang: "en-US"
-
-remote_theme: "mmistakes/minimal-mistakes@4.24.0"
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-include-cache
-  
 author:
-  name: "Lilly Jones, PhD"
+  name: "Lilly Jones"
   email: "lijo8146@colorado.edu"
-
-minimal_mistakes_skin: "default"
-
-# Footer links
-footer:
-  links:
-    - label: "Email"
-      icon: "fas fa-envelope"
-      url: "mailto:lijo8146@colorado.edu"
-    - label: "GitHub"
-      icon: "fab fa-github"
-      url: "https://github.com/lijo8146"
-
-# Appearance/SEO
-breadcrumbs: false
-search: false
-read_time: false
-show_date: false
-share: false
-
-# Accent colors
-accent_color: "#E5B34E"  # ochre on forest green
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - CONTENT-REVIEW.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - work

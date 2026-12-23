@@ -1,58 +1,53 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lilly Jones, PhD hydrogeologist, environmental hazards modeler, and geospatial data scientist.">
-  <title>Lilly Jones, PhD</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css">
-</head>
-<body>
-<a class="skip-link" href="#main-content">Skip to content</a>
-  <nav aria-label="Main navigation"><a class="name" href="/">Lilly Jones</a><ul class="nav-links"><li><a href="/#about">About</a></li><li><a href="/research/">Research</a></li><li><a href="/teaching/">Teaching</a></li><li><a href="/publications/">Publications</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
-  <main id="main-content">
-    <header class="hero">
-      <div class="eyebrow">CIRES Earth Lab · ESIIL · CU Boulder</div>
-      <h1>Lilly Jones</h1>
-      <p class="subtitle">Geoscientist · Earth Data Scientist · Educator</p>
-      <p class="tagline"><strong>Hydrogeologic modeling. Fire-vegetation and environmental hazards. Geospatial data science.</strong><br>Building reproducible computational pipelines that integrate multispectral remote sensing, large environmental datasets, and sovereignty-aligned data workflows.</p>
-      <div class="buttons"><a class="button primary" href="https://github.com/lijo8146" target="_blank" rel="noopener">GitHub</a><a class="button" href="https://github.com/lijo8146/systems_at_play" target="_blank" rel="noopener">Systems at Play</a><a class="button" href="https://www.linkedin.com/in/lillyjones3/" target="_blank" rel="noopener">LinkedIn</a></div>
-    </header>
+---
+layout: default
+title: Lilly Jones, PhD
+description: Environmental research, Earth data science teaching, and reproducible scientific computing at CU Boulder.
+---
+<header class="hero wrap">
+  <div>
+    <p class="eyebrow">CIRES Earth Lab · ESIIL · CU Boulder</p>
+    <h1>Environmental questions.<br><em>Computational possibilities.</em></h1>
+    <p class="intro">I’m Lilly Jones, a geoscientist, Earth data scientist, and educator. I study water, landscapes, and environmental hazards—and help people use code to explore the world around them.</p>
+    <div class="buttons"><a class="button primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentorship</a></div>
+  </div>
+  <aside class="hero-note" aria-label="Research question">
+    <p class="eyebrow">A question I’m exploring</p>
+    <h2>What can a model’s errors teach us?</h2>
+    <p>Shadow Ecology investigates whether spatial patterns in model residuals can reveal missing environmental processes or observation gaps.</p>
+    <a href="{{ '/research/' | relative_url }}#shadow-ecology">Read about Shadow Ecology →</a>
+  </aside>
+</header>
 
-    <section id="about"><div class="wrap"><div class="section-label">Background</div><h2>About</h2>
-      <div class="about"><div class="about-copy">
-        <p>I am an Associate Scientist at CIRES Earth Lab at the University of Colorado Boulder, where I work across hydrogeology, environmental hazards, geospatial data science, and education.</p>
-        <p>My research integrates multispectral and hyperspectral remote sensing, large environmental datasets, and reproducible computational pipelines. Current CIRES-funded work investigates whether geospatial structure in model residuals can improve predictions in data- and sensor-poor regions.</p>
-        <p>I am also the founder and principal data scientist of <a href="https://github.com/daearconsulting" target="_blank" rel="noopener">Daear Consulting, LLC</a>, partnering with Oglala Lakota College on a USDA-NIFA funded grant to build hydrologic and agricultural data cubes supporting analysis, teaching, and data sovereignty workflows.</p>
-        <p>As a Tribal college graduate and former Tribal college faculty at Oglala Lakota College, I am committed to reproducible, sovereignty-aligned geospatial workflows that center and support Tribal partners in environmental research.</p>
-      </div><aside class="sidebar">
-        <div class="card"><div class="card-label">Education</div><div class="degree"><span class="year">2021</span> PhD<br><em>Geology and Geological Engineering</em><small>South Dakota School of Mines and Technology</small></div><div class="degree">Graduate Certificate<br><em>Geospatial Technologies</em><small>South Dakota School of Mines and Technology</small></div><div class="degree"><span class="year">2013</span> BS<br><em>Interdisciplinary Earth &amp; Environmental Sciences</em><small>Oglala Lakota College</small></div></div>
-        <div class="card"><div class="card-label">Core Languages &amp; Platforms</div><div class="tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">C</span><span class="tag">Fortran</span><span class="tag">Bash</span><span class="tag">SQL/MySQL</span><span class="tag">Linux</span><span class="tag">Jupyter</span><span class="tag">VS Code</span><span class="tag">CURC / ACCESS</span></div></div>
-        <div class="card"><div class="card-label">Geospatial &amp; Data Engineering</div><div class="tags"><span class="tag">ArcGIS Pro</span><span class="tag">QGIS</span><span class="tag">GDAL/OGR</span><span class="tag">Rasterio</span><span class="tag">GeoPandas</span><span class="tag">PyProj</span><span class="tag">OSMnx</span><span class="tag">H3</span><span class="tag">Xarray</span><span class="tag">Dask</span><span class="tag">Zarr</span><span class="tag">STAC</span><span class="tag">Data Cubes</span></div></div>
-        <div class="card"><div class="card-label">Modeling &amp; Infrastructure</div><div class="tags"><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">TorchGeo</span><span class="tag">Scikit-learn</span><span class="tag">MODFLOW</span><span class="tag">ParFlow</span><span class="tag">NetworkX</span><span class="tag">AWS S3/EC2</span><span class="tag">Docker</span><span class="tag">HPC/SLURM</span></div></div>
-      </aside></div>
-    </div></section>
+<section id="about" class="band"><div class="wrap about">
+  <div><p class="eyebrow">About my work</p><h2>Science, place,<br>and shared learning.</h2></div>
+  <div class="about-copy">
+    <p>I work at CIRES Earth Lab at the University of Colorado Boulder, across hydrogeology, environmental hazards, geospatial data science, and education. My research connects remote sensing, environmental observations, and reproducible computational methods.</p>
+    <p>As part of the education team, I teach in the Graduate Earth Data Science Certificate program, ESIIL Stars, short courses, workshops, and hackathons.</p>
+    <p>I am a Tribal college graduate and former faculty member at Oglala Lakota College. That experience informs my commitment to practical learning and environmental research that respects Tribal partners’ authority over their data.</p>
+    <p class="small">This site brings together my academic research and teaching. My consulting work is described separately at <a href="https://daearconsulting.com/">Daear Consulting ↗</a>.</p>
+  </div>
+</div></section>
 
-    <section id="research"><div class="wrap"><div class="section-label">Areas of Focus</div><h2>Research</h2><div class="grid">
-      <article class="grid-item"><div class="number">01</div><h3>Hydrogeologic Modeling</h3><p>Environmental systems modeling from watershed processes to groundwater flow.</p></article>
-      <article class="grid-item"><div class="number">02</div><h3>Fire-Vegetation &amp; Environmental Hazard Modeling</h3><p>Predictive models for interacting hazards, landscapes, and resilience questions.</p></article>
-      <article class="grid-item"><div class="number">03</div><h3>Multispectral &amp; Hyperspectral Remote Sensing</h3><p>Integrating Earth-observation data to characterize complex environmental conditions.</p></article>
-      <article class="grid-item"><div class="number">04</div><h3>Geospatial Data Engineering</h3><p>Cloud-native data cubes and reproducible pipelines for large geospatial datasets.</p></article>
-      <article class="grid-item"><div class="number">05</div><h3>Geospatial Structure in Model Residuals</h3><p>Testing whether residual patterns can improve predictions in data- and sensor-poor regions.</p></article>
-      <article class="grid-item"><div class="number">06</div><h3>Sovereignty-Aligned Data Workflows</h3><p>Partner-centered computational practices for environmental research and teaching.</p></article>
-    </div><a class="section-link" href="/research/">Explore research projects →</a></div></section>
+<section class="wrap section"><div class="section-heading"><div><p class="eyebrow">Research</p><h2>Reading environmental systems.</h2></div><a href="{{ '/research/' | relative_url }}">Research background &amp; projects →</a></div>
+  <div class="work">
+    <article class="work-card"><p class="meta">01 · Spatial modeling</p><h3>Learning from residuals</h3><p>Investigating the geography of model errors through Shadow Ecology, a CIRES-funded research project.</p><a href="https://github.com/lijo8146/shadow-ecology">Shadow Ecology repository →</a></article>
+    <article class="work-card"><p class="meta">02 · Water &amp; landscapes</p><h3>Hydrogeology</h3><p>Groundwater vulnerability, spatial variation, and hydrologic modeling, grounded in doctoral research on the Pine Ridge Reservation.</p><a href="{{ '/research/' | relative_url }}#groundwater">Research foundations →</a></article>
+    <article class="work-card"><p class="meta">03 · Environmental hazards</p><h3>Fire &amp; vegetation</h3><p>Remote sensing and machine learning to investigate fuel conditions and wildfire risk in Southern California.</p><a href="{{ '/research/' | relative_url }}#wildfire">Wildfire research →</a></article>
+  </div>
+</section>
 
-    <section id="work"><div class="wrap"><div class="section-label">Selected repositories</div><h2>Research, teaching &amp; collaboration</h2><p class="work-intro">A selection of reproducible workflows, learning resources and projects in development. Explore the repositories for methods, data sources and current limitations.</p><div class="work-group"><h3 class="work-heading">Research &amp; environmental analysis</h3><div class="work"><article class="work-card"><div class="work-type">Research</div><h3>Shadow Ecology</h3><p>Investigating whether spatial patterns in land-cover model residuals reveal missing environmental processes or observation gaps.</p><a href="https://github.com/lijo8146/shadow-ecology" target="_blank" rel="noopener">View repository →</a></article><article class="work-card"><div class="work-type">Hyperspectral remote sensing</div><h3>EMIT Mineral Exploration</h3><p>A Cuprite, Nevada pilot for screening alteration minerals with NASA EMIT data. Spectral screening supports further geological validation; it does not establish mineral deposits.</p><a href="https://github.com/lijo8146/EMIT-mineral-exploration" target="_blank" rel="noopener">View repository →</a></article><article class="work-card"><div class="work-type">LiDAR &amp; quality assessment</div><h3>Forest Structure</h3><p>A reproducible point-cloud workflow for terrain and vegetation structure near Autzen Stadium, Oregon, with ground-classification comparisons and an explicit quality audit.</p><a href="https://github.com/lijo8146/lidar-forest-structure" target="_blank" rel="noopener">View repository →</a></article></div></div><div class="work-group"><h3 class="work-heading">Teaching &amp; open learning</h3><div class="work"><article class="work-card"><div class="work-type">Games &amp; systems</div><h3>Systems at Play</h3><p>Games, puzzles and simulations that make probability, algorithms, strategy and emergent behavior tangible through code.</p><a href="https://github.com/lijo8146/systems_at_play" target="_blank" rel="noopener">View repository →</a></article><article class="work-card"><div class="work-type">Reproducible research</div><h3>Scientists Who Code</h3><p>A beginner-friendly workflow and completed Boulder Creek streamflow example: obtain public data, document decisions, analyze results and collaborate through GitHub.</p><a href="https://github.com/lijo8146/scientists_who_code_demo_repo" target="_blank" rel="noopener">View repository →</a></article><article class="work-card"><div class="work-type">Guided learning series</div><h3>Geospatial Machine Learning</h3><p>Twenty-two lessons spanning coordinates, spatial evaluation, neural networks and retrieval. Synthetic practice exercises are distinct from optional real-data labs.</p><a href="https://github.com/lijo8146/geospatial_machine_learning" target="_blank" rel="noopener">View repository →</a></article></div></div><div class="work-group"><h3 class="work-heading">Place, data &amp; partnerships</h3><div class="work"><article class="work-card"><div class="work-type">Public-data prototype</div><h3>He Sapa Twin</h3><p>Mining records, watersheds and mapped streams in the Black Hills. This public-federal-data prototype retains territorial context; stream proximity is not evidence of contamination or risk.</p><a href="https://github.com/lijo8146/hesapatwin" target="_blank" rel="noopener">View repository →</a></article><article class="work-card"><div class="work-type">Discussion prototype</div><h3>Tribal-led Fire Stewardship</h3><p>Public-source fire-history modules, teaching pathways and governance worksheets. An independent discussion prototype, not yet approved by ESIIL; no restricted Tribal monitoring records.</p><a href="https://github.com/lijo8146/tribal-fire-stewardship" target="_blank" rel="noopener">View repository →</a></article><article class="work-card"><div class="work-type">Consulting &amp; collaboration</div><h3>Data Cubes &amp; Partnership</h3><p>Hydrologic and agricultural data workflows supporting analysis, teaching and Tribal data sovereignty through Daear Consulting’s partnership with Oglala Lakota College.</p><a href="https://github.com/daearconsulting" target="_blank" rel="noopener">Explore Daear Consulting →</a></article></div></div><a class="section-link" href="https://github.com/lijo8146?tab=repositories" target="_blank" rel="noopener">Browse all repositories →</a></div></section>
+<section class="band"><div class="wrap section"><div class="section-heading"><div><p class="eyebrow">Teaching &amp; open learning</p><h2>Room to ask, build, and explore.</h2></div><a href="{{ '/teaching/' | relative_url }}">Courses &amp; mentorship →</a></div>
+  <p class="section-intro">Environmental questions give programming a purpose. These open resources offer different ways into scientific computing, from a first reproducible analysis to spatial machine learning.</p>
+  <div class="work">
+    <article class="work-card"><p class="meta">Scientific workflows</p><h3>Scientists Who Code</h3><p>Practice obtaining public data, documenting decisions, analyzing streamflow, and collaborating through a Boulder Creek example.</p><a href="https://github.com/lijo8146/scientists_who_code_demo_repo">Explore the example →</a></article>
+    <article class="work-card"><p class="meta">Spatial data &amp; models</p><h3>Geospatial Machine Learning</h3><p>A guided series covering spatial foundations, modeling, and evaluation, with synthetic practice and optional real-data labs.</p><a href="https://github.com/lijo8146/geospatial_machine_learning">Explore the learning series →</a></article>
+    <article class="work-card"><p class="meta">Games &amp; systems</p><h3>Systems at Play</h3><p>Games, puzzles, and simulations for exploring probability, algorithms, strategy, and emergent behavior through code.</p><a href="https://github.com/lijo8146/systems_at_play">Explore the collection →</a></article>
+  </div>
+</div></section>
 
-    <section id="service"><div class="wrap"><div class="section-label">Leadership &amp; Teaching</div><h2>Service</h2><ul class="service">
-      <li><span class="service-num">01</span><div><h3>Instructor · Earth Lab</h3><p>Teaching reproducible data science, open-source geospatial tools, and environmental analysis to emerging scientists at CU Boulder.</p></div></li>
-      <li><span class="service-num">02</span><div><h3>Former Faculty · Oglala Lakota College</h3><p>Taught environmental science, geology, hydrology, and geospatial technologies; mentored first-generation and Indigenous students in research and scientific communication.</p></div></li>
-      <li><span class="service-num">03</span><div><h3>Founder &amp; Principal Data Scientist · <a href="https://github.com/daearconsulting" target="_blank" rel="noopener">Daear Consulting, LLC</a></h3><p>Currently partnering with Oglala Lakota College on a USDA-NIFA funded grant to build hydrologic and agricultural data cubes for analysis, teaching, and data sovereignty workflows.</p></div></li>
-    </ul><a class="section-link" href="/teaching/">Courses, teaching resources and mentorship →</a></div></section>
-  </main>
-  <footer class="wrap"><span>Lilly Jones, PhD · CU Boulder</span><ul><li><a href="https://github.com/daearconsulting" target="_blank" rel="noopener">Daear LLC</a></li><li><a href="https://github.com/lijo8146" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/lillyjones3/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/contact/">Contact</a></li></ul></footer>
-</body>
-</html>
+<section class="wrap section about"><div><p class="eyebrow">Academic background</p><h2>Grounded in Earth science.</h2><a href="{{ '/publications/' | relative_url }}">Publications &amp; presentations →</a></div><div>
+  <div class="degree"><p class="meta">2021 · PhD</p><h3>Geology and Geological Engineering</h3><p>South Dakota School of Mines and Technology</p></div>
+  <div class="degree"><p class="meta">Graduate certificate</p><h3>Geospatial Technologies</h3><p>South Dakota School of Mines and Technology</p></div>
+  <div class="degree"><p class="meta">2013 · BS</p><h3>Interdisciplinary Earth &amp; Environmental Sciences</h3><p>Oglala Lakota College</p></div>
+</div></section>
+<section class="contact-band"><div class="wrap"><p class="eyebrow">Research &amp; teaching</p><h2>Let’s start with a question.</h2><p>For academic collaboration, teaching, and mentorship:</p><a href="mailto:lijo8146@colorado.edu">lijo8146@colorado.edu →</a></div></section>

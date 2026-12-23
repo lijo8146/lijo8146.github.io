@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="identity" href="{{ '/' | relative_url }}">Lilly Jones<span>PhD · Earth data science</span></a>
+      <nav aria-label="Main navigation"><ul class="nav-links">
+        {% for item in site.data.navigation.main %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul></nav>
+    </div>
+  </header>
+  <main id="main-content">{{ content }}</main>
+  <footer class="wrap site-footer">
+    <p>Lilly Jones, PhD<br><span>CIRES Earth Lab · ESIIL · CU Boulder</span></p>
+    <ul><li><a href="mailto:lijo8146@colorado.edu">Email</a></li><li><a href="https://github.com/lijo8146">GitHub</a></li><li><a href="https://www.linkedin.com/in/lillyjones3/">LinkedIn</a></li><li><a href="https://daearconsulting.com/">Daear Consulting ↗</a></li></ul>
+  </footer>
+</body>
+</html>
