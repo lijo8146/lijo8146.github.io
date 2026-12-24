@@ -4,3 +4,11 @@
 @media(max-width:900px){.hero{gap:2rem;grid-template-columns:1.7fr 1fr}.masthead{align-items:flex-start}.nav-links{justify-content:flex-end;gap:.5rem 1rem}.about{gap:2.5rem}.work{gap:1.2rem}}
 @media(max-width:680px){.wrap{width:calc(100% - 2.5rem)}.masthead{display:block}.nav-links{justify-content:flex-start;margin-top:1rem;gap:.35rem 1rem}.nav-links a{padding:.5rem 0}.hero{grid-template-columns:1fr;padding-block:3rem;gap:2.5rem}.hero-note{padding:1.5rem}.about,.work,.contact-grid{grid-template-columns:1fr}.about{gap:1.5rem;padding-block:3rem}.section{padding-block:3rem}.section-heading{display:block}.section-heading>a{display:inline-block;margin-top:1rem}.work{gap:.3rem}.site-footer{display:block}.site-footer ul{margin-top:1rem}.page-header{padding-block:3rem 1.5rem}}
 @media print{body{background:#fff;color:#000;font-size:11pt}.wrap{width:100%}.site-header,.buttons,.site-footer,.skip-link{display:none}.hero,.about,.work{display:block}.hero,.section,.about,.page-header,.page-content section{padding-block:1rem}.band,.hero-note,.contact-band,.card{background:#fff;color:#000;border:0}.hero-note{padding:1rem 0}a,.hero-note a,.contact-band a,.meta,.eyebrow,.hero-note .eyebrow,.contact-band .eyebrow{color:#000}.work-card,.entry,.degree{break-inside:avoid}h1{font-size:30pt}h2{font-size:23pt}h3{font-size:15pt}}
+
+/* Group methods by scientific purpose while keeping longer descriptions readable. */
+.method-list { margin: 1.5rem 0; }
+.method-list > div { padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.method-list dt { font-weight: 600; margin-bottom: .4rem; }
+.method-list dd { margin: 0; }
+.methods { font-size: .92rem; color: var(--muted); }
+.page-content a { overflow-wrap: anywhere; }

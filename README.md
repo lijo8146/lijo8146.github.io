@@ -1,18 +1,18 @@
-# Lilly Jones, PhD — academic website
+# Lilly Jones, PhD: academic website
 
 Research, teaching, publications, and mentorship associated with CIRES Earth Lab, ESIIL, and CU Boulder. Independent consulting is linked separately through Daear Consulting.
 
 ## Editing
 
 - `index.html`: academic homepage.
-- `research.md`, `teaching.md`, `publications.md`, `contact.md`: content pages.
+- `profile.md`, `research.md`, `teaching.md`, `publications.md`, `contact.md`: content pages.
 - `_layouts/default.html`: shared navigation, metadata, and footer.
 - `_layouts/page.html`: content-page heading and body.
 - `_data/navigation.yml`: navigation across all pages.
 - `assets/css/site.css`: responsive screen and print styles using local system fonts.
 - `CONTENT-REVIEW.md`: unpublished factual follow-up.
 
-No browser scripts, analytics, remote themes, external fonts, or form services are required. The website does not include a personal CV.
+No browser scripts, analytics, remote themes, external fonts, or form services are required. The academic profile presents selected CV material. The supplied CV attachment, personal email, and location are not copied into the repository; academic contact uses the CU Boulder email.
 
 ## Preview and publication
 
